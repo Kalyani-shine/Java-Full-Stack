@@ -39,7 +39,18 @@ Java-Full-Stack/
     ├── pom.xml
     └── README.md
 ```
-
+## Installation & Run Instructions
+1. **Prerequisites:** Ensure **Java JDK 21** and **Maven** are installed on your system.
+2. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Kalyani-shine/Java-Full-Stack.git
+   cd Java-Full-Stack/Task-1
+   ```
+3. **Compile and run using Maven (or open in IntelliJ IDEA):**
+   ```bash
+   mvn compile
+   mvn exec:java -Dexec.mainClass="main.Main"
+   ```
 ## Output Screenshots
 ![Console Menu](screenshots/menu.png)
 ![Student Records Output](screenshots/output.png)

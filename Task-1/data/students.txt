@@ -1,0 +1,4 @@
+101,Ram,18,CSE
+102,Raksha,19,EEE
+103,Kalyani,19,CSE
+104,Kavya,17,ECE
